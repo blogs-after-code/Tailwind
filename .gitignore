@@ -3,6 +3,14 @@ node_modules/
 dist/
 dist-ssr/
 .vite/
+.vite-temp/
+
+# Next.js and Vercel generated files
+.next/
+/tailwind-next-js/out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
 
 # Local environment files
 .env
