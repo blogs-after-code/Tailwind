@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #ff5733;
+    --color-secondary: #123456;
+    --font-heading: "Poppins", sans-serif;
+}
